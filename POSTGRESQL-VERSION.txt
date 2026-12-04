@@ -1,0 +1,7 @@
+PostgreSQL usado pelo Docker Compose do Observa PB:
+Imagem: postgres:19-alpine3.24
+PGDATA: /var/lib/postgresql/19/docker
+Volume persistente: observa_db19 montado em /var/lib/postgresql
+
+A configuração segue os caminhos da imagem oficial para PostgreSQL 18 e posteriores.
+A instalação PostgreSQL no Windows é independente do container.

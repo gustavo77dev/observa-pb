@@ -1,0 +1,24 @@
+
+# Ambiente Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Configurações e senhas
+.env
+.env.*
+!.env.example
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos temporários
+*.log
+.DS_Store
+
+# Configurações de editores
+.vscode/
+.idea/
