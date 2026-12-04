@@ -13,18 +13,18 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Generator
 
-from fastapi import Depends, FastAPI, File, HTTPException, Request, UploadFile # pyright: ignore[reportMissingImports]
-from fastapi.responses import HTMLResponse, JSONResponse, Response # pyright: ignore[reportMissingImports]
-from fastapi.staticfiles import StaticFiles # pyright: ignore[reportMissingImports]
-from sqlalchemy import Boolean, Date, DateTime, Float, ForeignKey, Integer, String, Text, create_engine, func, select, inspect as sa_inspect, text # pyright: ignore[reportMissingImports]
-from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column, relationship, sessionmaker # pyright: ignore[reportMissingImports]
-from starlette.middleware.sessions import SessionMiddleware # pyright: ignore[reportMissingImports]
-from jinja2 import Environment, FileSystemLoader, select_autoescape # pyright: ignore[reportMissingImports]
+from fastapi import Depends, FastAPI, File, HTTPException, Request, UploadFile 
+from fastapi.responses import HTMLResponse, JSONResponse, Response 
+from fastapi.staticfiles import StaticFiles 
+from sqlalchemy import Boolean, Date, DateTime, Float, ForeignKey, Integer, String, Text, create_engine, func, select, inspect as sa_inspect, text 
+from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column, relationship, sessionmaker 
+from starlette.middleware.sessions import SessionMiddleware 
+from jinja2 import Environment, FileSystemLoader, select_autoescape 
 
 BASE_DIR = Path(__file__).resolve().parent
 INSTANCE_DIR = BASE_DIR / "instance"
 INSTANCE_DIR.mkdir(exist_ok=True)
-
+#teste
 INDICATORS: dict[str, dict[str, Any]] = {
     "saude": {"label": "Saúde", "weight": 25, "color": "#159b9a"},
     "educacao": {"label": "Educação", "weight": 25, "color": "#5277d6"},
